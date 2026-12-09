@@ -79,9 +79,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2.5px solid var
 
 nav.main{display:flex;gap:0;margin-top:20px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 nav.main a{flex:1;text-align:center;font-family:var(--sans);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;
-nav.main a[href$="/playoff-picture/"]~a.nav-playoff{display:none} /* avoid a duplicate if Ghost nav also has it */
   padding:12px 8px;border-right:2px solid var(--ink);transition:background .15s ease,color .15s ease}
 nav.main a:last-child{border-right:0}
+nav.main a[href$="/rhode-island-fc-offseason-tracker-2027-season-2/"]~a.nav-offseason{display:none} /* avoid a duplicate if Ghost nav also has it */
 nav.main a:hover{background:var(--ink);color:var(--paper)}
 nav.main a.on{background:var(--gold-bright);color:var(--ink)}
 .navtoggle{position:absolute;left:-9999px;opacity:0}
